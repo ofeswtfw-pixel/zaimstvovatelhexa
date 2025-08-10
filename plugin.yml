@@ -1,0 +1,8 @@
+name: HolyBourgeois
+main: ru.example.holybourgeois.HolyBourgeoisPlugin
+version: 1.0
+api-version: 1.16
+commands:
+  burzhui:
+    description: Открыть магазин Буржуй
+    usage: /burzhui
